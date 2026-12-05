@@ -84,3 +84,17 @@
 /api/apps/v1alpha1/*/types.go
 /api/apps/v1alpha1/*/zz_generated.deepcopy.go
 /packages/system/*/cozyrds/
+
+# agent-proof gate files: changes need review by the owner
+/.agent-proof.yaml @tym83
+/.agent-proof/ @tym83
+/.github/ @tym83
+/.claude/ @tym83
+/AGENTS.md @tym83
+/CLAUDE.md @tym83
+Makefile @tym83
+*.mk @tym83
+/lefthook.yml @tym83
+/.golangci.yml @tym83
+**/testutil/ @tym83
+**/testing/ @tym83
