@@ -2064,13 +2064,16 @@ func fakeDataVolumeInformer(t *testing.T, informers *informertest.FakeInformers)
 }
 
 // dataVolumeInformers seeds the DataVolume informer, because FakeInformers
-// creates every informer it builds itself already synced.
+// creates every informer it builds itself already synced. The scheme is set
+// up front because FakeInformers fills it lazily on every lookup, which races
+// with the lookup the started source makes from its own goroutine.
 func dataVolumeInformers(synced bool) (*informertest.FakeInformers, *controllertest.FakeInformer) {
 	fi := controllertest.NewFakeInformer()
 	if synced {
 		fi.Synced()
 	}
 	return &informertest.FakeInformers{
+		Scheme:         runtime.NewScheme(),
 		InformersByGVK: map[schema.GroupVersionKind]toolscache.SharedIndexInformer{dataVolumeGVK: fi},
 	}, fi
 }
