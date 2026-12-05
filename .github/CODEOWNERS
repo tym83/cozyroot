@@ -85,16 +85,17 @@
 /api/apps/v1alpha1/*/zz_generated.deepcopy.go
 /packages/system/*/cozyrds/
 
-# agent-proof gate files: changes need review by the owner
-/.agent-proof.yaml @tym83
-/.agent-proof/ @tym83
-/.github/ @tym83
-/.claude/ @tym83
-/AGENTS.md @tym83
-/CLAUDE.md @tym83
-Makefile @tym83
-*.mk @tym83
-/lefthook.yml @tym83
-/.golangci.yml @tym83
-**/testutil/ @tym83
-**/testing/ @tym83
+# agent-proof gate files: changes need review by the owner. The default owners
+# are repeated because a later rule replaces the catch-all (see above).
+/.agent-proof.yaml @tym83 @kvaps @lllamnyp @lexfrei @myasnikovdaniil @IvanHunters
+/.agent-proof/ @tym83 @kvaps @lllamnyp @lexfrei @myasnikovdaniil @IvanHunters
+/.github/ @tym83 @kvaps @lllamnyp @lexfrei @myasnikovdaniil @IvanHunters
+/.claude/ @tym83 @kvaps @lllamnyp @lexfrei @myasnikovdaniil @IvanHunters
+/AGENTS.md @tym83 @kvaps @lllamnyp @lexfrei @myasnikovdaniil @IvanHunters
+/CLAUDE.md @tym83 @kvaps @lllamnyp @lexfrei @myasnikovdaniil @IvanHunters
+Makefile @tym83 @kvaps @lllamnyp @lexfrei @myasnikovdaniil @IvanHunters
+*.mk @tym83 @kvaps @lllamnyp @lexfrei @myasnikovdaniil @IvanHunters
+/lefthook.yml @tym83 @kvaps @lllamnyp @lexfrei @myasnikovdaniil @IvanHunters
+/.golangci.yml @tym83 @kvaps @lllamnyp @lexfrei @myasnikovdaniil @IvanHunters
+**/testutil/ @tym83 @kvaps @lllamnyp @lexfrei @myasnikovdaniil @IvanHunters
+**/testing/ @tym83 @kvaps @lllamnyp @lexfrei @myasnikovdaniil @IvanHunters
